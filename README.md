@@ -94,7 +94,7 @@ void main() {
     motorcycle
   ];
 
-  print('СПИСОК ТРАНСПОРТА');
+  print('Список транспорта');
 
   for (var transport in transports) {
     transport.showInfo();
@@ -107,7 +107,7 @@ void main() {
   car1.refuel();
   motorcycle.refuel();
 
-  print('ИЗМЕНЕНИЕ СКОРОСТИ');
+  print('Изменение скорости');
 
   car1.speed = 150;
   car1.showInfo();
